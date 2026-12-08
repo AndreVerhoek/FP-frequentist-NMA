@@ -1,0 +1,2 @@
+"network","n","events","p1","p1_lower","p1_upper","p2","p2_lower","p2_upper","fixed_ll","var_ll","dAIC_fixed_minus_var","lr_p","bayes_deviance"
+"ARCHES + TITAN",2202,653,-3,-3,-2.40248267337526,-3,-3,3,-3020.04084416348,-3006.35904841064,23.3635915056821,1.14306677636552e-06,13.5430018904981
